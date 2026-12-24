@@ -34,11 +34,11 @@
 
 ### 👨‍💻 About Me
 
-I am an **Administrative Manager and Citizen Developer** studying and learning about **Software Development**, and in my free time I study **Data Science**. With over 7 years of experience solving business problems, I am now channeling this logic and efficiency into full-stack development.
+I am an **Administrative Manager and Full-Stack Developer**. With over 8 years of experience solving business problems, I build management systems and automate administrative processes to simplify how companies run.
 
 My focus is on building robust, scalable applications that bridge the gap between administrative needs and technical solutions.
 
-- 🔭 **Current Project:** A business management platform with a web dashboard and mobile app.
+- 🔭 **Current Project:** A business management platform bringing together **inventory**, **HR**, **digital price displays**, and **product pricing**.
 - 🌱 **Core Stack:** End-to-end **TypeScript**, with **NestJS** and **PostgreSQL** on the back end, **React** and **Next.js** on the front end, and **Capacitor** for mobile.
 - 🎯 **Goal:** To master full-stack architecture and deliver production-grade software.
 - ⚡ **Offline:** I play guitar, sing, and train calisthenics to keep the mind and body sharp. 🎸🎤🤸🏻‍♂️

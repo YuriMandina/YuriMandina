@@ -32,11 +32,11 @@
 
 ### 👨‍💻 Sobre Mim
 
-Sou um **Gerente Administrativo e Desenvolvedor Cidadão** estudando e aprendendo sobre **Desenvolvimento de Software** e nas horas vagas estudo sobre **Ciência de Dados**. Com mais de 7 anos de experiência resolvendo problemas de negócios, estou agora canalizando essa lógica e eficiência para o desenvolvimento full-stack.
+Sou **Gerente Administrativo e Desenvolvedor Full-Stack**. Com mais de 8 anos de experiência resolvendo problemas de negócios, crio sistemas de gestão e automatizo processos administrativos para simplificar a rotina das empresas.
 
 Meu foco é construir aplicações robustas e escaláveis que unam as necessidades administrativas às soluções técnicas.
 
-- 🔭 **Projeto Atual:** Plataforma de gestão empresarial, com painel web e app mobile.
+- 🔭 **Projeto Atual:** Plataforma de gestão empresarial que reúne **estoque**, **departamento pessoal**, **painel de preços** e **precificação de produtos**.
 - 🌱 **Stack Principal:** **TypeScript** de ponta a ponta, com **NestJS** e **PostgreSQL** no back-end, **React** e **Next.js** no front-end e **Capacitor** no mobile.
 - 🎯 **Objetivo:** Dominar arquitetura full-stack e entregar software pronto para produção.
 - ⚡ **Offline:** Toco violão, canto e treino calistenia para manter mente e corpo afiados. 🎸🎤🤸🏻‍♂️
