@@ -10,7 +10,7 @@
 
 <h1>Yuri Mandina <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="40" alt=""></h1>
 
-<img src="https://readme-typing-svg.demolab.com?font=Stack+Sans+Notch&size=22&pause=1000&vCenter=true&width=420&height=40&lines=Administrative+Manager;Full-Stack+Developer;Process+Automation" alt="Administrative Manager and Full-Stack Developer" />
+<img src="https://readme-typing-svg.demolab.com?font=Stack+Sans+Notch&size=22&pause=1000&vCenter=true&width=340&height=40&lines=Administrative+Manager;Full-Stack+Developer;Process+Automation" alt="Administrative Manager and Full-Stack Developer" />
 
 **I know administrative work from the inside, and I build the systems that simplify it.**
 

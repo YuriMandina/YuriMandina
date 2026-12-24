@@ -10,7 +10,7 @@
 
 <h1>Yuri Mandina <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="40" alt=""></h1>
 
-<img src="https://readme-typing-svg.demolab.com?font=Stack+Sans+Notch&size=22&pause=1000&vCenter=true&width=420&height=40&lines=Gerente+Administrativo;Desenvolvedor+Full-Stack;Automa%C3%A7%C3%A3o+de+processos" alt="Gerente Administrativo e Desenvolvedor Full-Stack" />
+<img src="https://readme-typing-svg.demolab.com?font=Stack+Sans+Notch&size=22&pause=1000&vCenter=true&width=340&height=40&lines=Gerente+Administrativo;Desenvolvedor+Full-Stack;Automa%C3%A7%C3%A3o+de+processos" alt="Gerente Administrativo e Desenvolvedor Full-Stack" />
 
 **Conheço a rotina administrativa por dentro e crio os sistemas que a simplificam.**
 
