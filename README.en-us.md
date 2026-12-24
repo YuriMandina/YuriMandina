@@ -38,9 +38,8 @@ I am an **Administrative Manager and Citizen Developer** studying and learning a
 
 My focus is on building robust, scalable applications that bridge the gap between administrative needs and technical solutions.
 
-- 🔭 **Current Project:** An **inventory management system** integrated with an ERP, with a web dashboard for managers and an Android counting app that works offline.
+- 🔭 **Current Project:** A business management platform with a web dashboard and mobile app.
 - 🌱 **Core Stack:** End-to-end **TypeScript**, with **NestJS** and **PostgreSQL** on the back end, **React** and **Next.js** on the front end, and **Capacitor** for mobile.
-- 🔧 **In Progress:** Unifying my management systems into a single modular platform, gradually migrating them to **TypeScript**.
 - 🎯 **Goal:** To master full-stack architecture and deliver production-grade software.
 - ⚡ **Offline:** I play guitar, sing, and train calisthenics to keep the mind and body sharp. 🎸🎤🤸🏻‍♂️
 

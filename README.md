@@ -36,9 +36,8 @@ Sou um **Gerente Administrativo e Desenvolvedor Cidadão** estudando e aprendend
 
 Meu foco é construir aplicações robustas e escaláveis que unam as necessidades administrativas às soluções técnicas.
 
-- 🔭 **Projeto Atual:** Sistema de **inventário de estoque** integrado a ERP, com painel web para a gerência e app Android de contagem que funciona offline.
+- 🔭 **Projeto Atual:** Plataforma de gestão empresarial, com painel web e app mobile.
 - 🌱 **Stack Principal:** **TypeScript** de ponta a ponta, com **NestJS** e **PostgreSQL** no back-end, **React** e **Next.js** no front-end e **Capacitor** no mobile.
-- 🔧 **Em andamento:** Unificando meus sistemas de gestão em uma única plataforma modular, com migração gradual para **TypeScript**.
 - 🎯 **Objetivo:** Dominar arquitetura full-stack e entregar software pronto para produção.
 - ⚡ **Offline:** Toco violão, canto e treino calistenia para manter mente e corpo afiados. 🎸🎤🤸🏻‍♂️
 
