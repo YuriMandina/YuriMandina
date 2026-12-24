@@ -34,12 +34,12 @@
 
 ### 👨‍💻 About Me
 
-I am an Administrative Assistant (Operational Focal Point and Citizen Developer) studying and learning about **Software Development**, and in my free time I study **Data**. With over 7 years of experience solving business problems, I am now channeling this logic and efficiency into full-stack development.
+I am an **Administrative Manager and Citizen Developer** studying and learning about **Software Development**, and in my free time I study **Data Science**. With over 7 years of experience solving business problems, I am now channeling this logic and efficiency into full-stack development.
 
 My focus is on building robust, scalable applications that bridge the gap between administrative needs and technical solutions.
 
-- 🔭 **Current Project:** Developing <a href="https://github.com/YuriMandina/Painel_Precos_DisplayDigital" target="_blank">**Painel De Preços DisplayDigital**</a>
-- 🌱 **Core Stack:** Specializing in **Python** and **JavaScript** ecosystems.
+- 🔭 **Current Project:** An **inventory management system** integrated with an ERP, with a web dashboard for managers and an Android counting app that works offline.
+- 🌱 **Core Stack:** End-to-end **TypeScript**, with **NestJS** and **PostgreSQL** on the back end, **React** and **Next.js** on the front end, and **Capacitor** for mobile.
 - 🎯 **Goal:** To master full-stack architecture and deliver production-grade software.
 - ⚡ **Offline:** I play guitar, sing, and train calisthenics to keep the mind and body sharp. 🎸🎤🤸🏻‍♂️
 
@@ -50,21 +50,22 @@ My focus is on building robust, scalable applications that bridge the gap betwee
 <h3 align="left">⚙️ Tech Stack & Environment</h3>
 
 <div align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJS" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
 </div>
 
 <div align="left">
-  <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
-  <img src="https://img.shields.io/badge/Tailwind-grey?style=for-the-badge&logo=tailwind-css&logoColor=38B2AC" alt="Tailwind" />  
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-0F172A?style=for-the-badge&logo=tailwindcss&logoColor=38B2AC" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Capacitor-119EFF?style=for-the-badge&logo=capacitor&logoColor=white" alt="Capacitor" />
 </div>
 
 <div align="left">
   <img src="https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visualstudiocode&logoColor=white&clean=1" alt="VS Code" />
-  <img src="https://img.shields.io/badge/PyCharm-000000?style=for-the-badge&logo=pycharm&logoColor=white" alt="PyCharm" />
+  <img src="https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
 </div>
 
 <br>
@@ -79,7 +80,7 @@ My focus is on building robust, scalable applications that bridge the gap betwee
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=YuriMandina&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=true&order=1" height="160" alt="stats graph" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=YuriMandina&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=6&theme=dracula&hide_border=true&order=2" height="160" alt="languages graph" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=YuriMandina&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=6&hide=python&theme=dracula&hide_border=true&order=2" height="160" alt="languages graph" />
 </div>
 
 <br>
